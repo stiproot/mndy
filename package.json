@@ -39,6 +39,7 @@
     "effect": "^3.12.5",
     "markdownlint-cli": "^0.43.0",
     "turbo": "^2.9.16",
+    "typescript": "^5.7.0",
     "vitest": "^3.0.0"
   }
 }

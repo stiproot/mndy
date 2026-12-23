@@ -29,6 +29,12 @@
         "source": "github",
         "repo": "stiproot/plan-management"
       }
+    },
+    "h-marketplace": {
+      "source": {
+        "source": "github",
+        "repo": "stiproot/h"
+      }
     }
   },
   "enabledPlugins": {
@@ -37,7 +43,8 @@
     "c4-mermaid-plugin@c4-mermaid": true,
     "code-comprehension@code-comprehension-marketplace": true,
     "hex-arch@hex-arch-marketplace": true,
-    "plan-management@plan-management-marketplace": true
+    "plan-management@plan-management-marketplace": true,
+    "h@h-marketplace": true
   },
   "hooks": {
     "PreToolUse": [
